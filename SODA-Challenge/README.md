@@ -1,7 +1,8 @@
 # Team Information
 **Team Name:** أفضل تمور
 
-**Institution:** Umm Al-Qura University, College of Computers 
+**Institution:** Umm Al-Qura University, College of Computers
+
 **Team Members:**
 - Riham Hussein Wan-Deraman, Computer Science and Artificial Intelligence Department
 - Maryam Ayman Ajabnoor, Computer Science and Artificial Intelligence Department
