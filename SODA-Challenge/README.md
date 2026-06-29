@@ -1,16 +1,12 @@
----
-
 # Team Information
 **Team Name:** أفضل تمور
 
-**Institution:** Umm Al-Qura University 
+**Institution:** Umm Al-Qura University, College of Computers 
 **Team Members:**
 - Riham Hussein Wan-Deraman, Computer Science and Artificial Intelligence Department
 - Maryam Ayman Ajabnoor, Computer Science and Artificial Intelligence Department
 - Sara Saeed Al-Ghamdi, Data Science Department
 - Farah Maher Bukhari, Software Engineering Department
-
----
 
 # Overview
 
@@ -121,10 +117,4 @@ Second, and more critically, we trained a **ConvNeXt-Large** configuration with 
 
 The key lesson: **a higher Public Score does not guarantee a higher Private Score**
 
----
 
-# Acknowledgements
-
-We would like to thank the organizers of the SODA Challenge and Umm Al-Qura University for providing this valuable opportunity to tackle a real-world Saudi agricultural classification problem.
-
----
