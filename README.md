@@ -18,5 +18,11 @@ In this repository, you will find all about my journey in AI field, sharing my p
 - **Software Engineering:** System Architecture, UML Modeling, UI/UX Prototyping.
 - **Soft Skills:** Technical Leadership, Team Collaboration, Problem Solving.
 
+## 📂 Projects
+| Project | Description | Tech |
+|---|---|---|
+| [SODA Challenge](./SODA-Challenge) | Fine-grained classification of 13 Saudi date varieties from images, using a fine-tuned ConvNeXt-Base. | PyTorch, timm, Computer Vision |
+| [TeamMatch](./TeamMatch-Personality-Team-Formation) | Predicts Big Five personality traits from 10 questions and recommends compatible teammates by personality and skills. | scikit-learn, XGBoost, SHAP, K-Means |
+
 ## 📫 Let's Connect!
 - **LinkedIn:** [www.linkedin.com/in/marnoor]
